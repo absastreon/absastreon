@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi I'm absastreon.
 
-<!--
-**absastreon/absastreon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work solo on small, useful software. Currently in London.
 
-Here are some ideas to get you started:
+**Live**
+- [Bastion](https://bastion.wiki) · privacy-first security scanner for web projects · `npx bastion-scan`
+- [NotchWise](https://notchwise.app) · spaced repetition flashcards that live in your MacBook notch
+- [ParkMoto](https://parkmoto.london) · motorcycle parking bays in London, mapped and growing weekly
+- [Lovable-Eject](https://github.com/absastreon/lovable-eject) · gets your code out of Lovable
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**In the workshop**
+A personal finance tracker, a business ops platform, and a morning dashboard. Running on my own machine until they earn their place.
+
+---
+
+More at [absastreon.github.io](https://absastreon.github.io) — build notes, the bike, what I use.
